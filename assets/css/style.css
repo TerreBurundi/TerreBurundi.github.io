@@ -528,3 +528,140 @@ h1 {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* Burundi-specific context, plaster alternatives, Gatumba and source references */
+.burundi-section { background: #fbfaf6; }
+
+.burundi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.burundi-card {
+  padding: 1.6rem;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--clay);
+  border-radius: 5px;
+  background: var(--paper);
+}
+
+.burundi-card h3,
+.gatumba-card h3 {
+  margin-bottom: .75rem;
+  font-size: 1.45rem;
+}
+
+.burundi-card p,
+.gatumba-card p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: .94rem;
+}
+
+.burundi-card .text-link { font-size: .88rem; }
+
+.local-note {
+  margin: 1.4rem 0 0;
+  padding: 1rem 1.2rem;
+  border-left: 3px solid var(--clay);
+  background: var(--cream);
+  color: var(--ink-soft);
+  font-size: .9rem;
+}
+
+.finish-list {
+  margin: 1rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--ink-soft);
+  font-size: .9rem;
+}
+
+.finish-list li { margin-bottom: .8rem; }
+.finish-list li:last-child { margin-bottom: 0; }
+.finish-list strong { color: var(--forest); }
+
+.finish-caution {
+  margin-top: 1rem !important;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: .86rem;
+}
+
+.gatumba-section {
+  background: #f0eee5;
+}
+
+.gatumba-section .section-heading { max-width: 900px; }
+
+.gatumba-source {
+  margin-top: 1rem !important;
+  padding-left: 1rem;
+  border-left: 3px solid var(--clay);
+  font-size: .93rem !important;
+}
+
+.gatumba-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.gatumba-card {
+  padding: 1.6rem;
+  border: 1px solid #d8d5c9;
+  border-radius: 5px;
+  background: rgba(255, 254, 250, .86);
+}
+
+.gatumba-card .material-number { margin-bottom: 1rem; }
+
+.gatumba-alert {
+  margin: 1.5rem 0 0;
+  padding: 1.15rem 1.3rem;
+  border-left: 4px solid #a95737;
+  background: #fffefa;
+  color: var(--ink);
+  font-size: .92rem;
+}
+
+.sources-section { background: #fffefa; }
+
+.source-list {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.source-list li {
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--cream);
+}
+
+.source-list a {
+  display: inline-block;
+  margin-bottom: .25rem;
+  font-weight: 700;
+}
+
+.source-list span {
+  display: block;
+  color: var(--ink-soft);
+  font-size: .88rem;
+}
+
+@media (max-width: 850px) {
+  .burundi-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 620px) {
+  .burundi-grid,
+  .gatumba-grid { grid-template-columns: 1fr; }
+  .burundi-card,
+  .gatumba-card { padding: 1.25rem; }
+}
