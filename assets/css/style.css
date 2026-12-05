@@ -665,3 +665,195 @@ h1 {
   .burundi-card,
   .gatumba-card { padding: 1.25rem; }
 }
+
+
+/* Local timber design and fabrication */
+.timber-section { background: #fbfaf6; }
+
+.timber-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(250px, .65fr);
+  align-items: start;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.timber-intro h3 {
+  margin-bottom: .75rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.timber-intro p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.timber-callout {
+  padding: 1.35rem;
+  border-left: 3px solid var(--clay);
+  background: #eee9dc;
+}
+
+.timber-callout strong {
+  display: block;
+  margin-bottom: .45rem;
+  color: var(--forest);
+}
+
+.timber-callout p {
+  font-size: .9rem;
+}
+
+.timber-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.timber-card {
+  padding: 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper);
+}
+
+.timber-card h3 {
+  margin-bottom: .75rem;
+  font-size: 1.45rem;
+}
+
+.timber-card p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: .94rem;
+}
+
+.timber-card .timber-limit {
+  margin-top: .9rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--line);
+  color: var(--forest);
+  font-size: .86rem;
+  font-weight: 600;
+}
+
+.truss-figure {
+  margin: 1.5rem 0 0;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #f1eee5;
+}
+
+.truss-figure svg {
+  display: block;
+  width: min(100%, 760px);
+  height: auto;
+  margin-inline: auto;
+}
+
+.truss-line {
+  stroke: #865337;
+  stroke-width: 11;
+  stroke-linecap: round;
+  fill: none;
+}
+
+.truss-secondary {
+  stroke: #526b59;
+  stroke-width: 7;
+}
+
+.truss-node { fill: #b96d45; }
+
+.truss-label {
+  fill: #20332b;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.truss-figure figcaption {
+  margin-top: .8rem;
+  color: var(--ink-soft);
+  font-size: .82rem;
+  text-align: center;
+}
+
+.timber-workflow {
+  margin-top: 3rem;
+}
+
+.timber-workflow .section-heading {
+  margin-bottom: 1.5rem;
+}
+
+.timber-workflow .section-heading h3 {
+  margin-bottom: .75rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.workflow-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: timber-step;
+}
+
+.workflow-list li {
+  min-height: 145px;
+  padding: 1.2rem;
+  border-top: 3px solid var(--clay);
+  background: #f1eee5;
+  counter-increment: timber-step;
+}
+
+.workflow-list li::before {
+  content: "ÉTAPE 0" counter(timber-step);
+  display: block;
+  margin-bottom: .55rem;
+  color: var(--clay);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.workflow-list strong,
+.workflow-list span {
+  display: block;
+}
+
+.workflow-list strong {
+  margin-bottom: .35rem;
+  color: var(--forest);
+}
+
+.workflow-list span {
+  color: var(--ink-soft);
+  font-size: .86rem;
+}
+
+.timber-warning {
+  margin: 1.6rem 0 0;
+  padding: 1.2rem 1.35rem;
+  border-left: 4px solid #a95737;
+  background: #f6e9df;
+  color: var(--ink);
+  font-size: .92rem;
+}
+
+@media (max-width: 850px) {
+  .timber-intro { grid-template-columns: 1fr; }
+  .workflow-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 620px) {
+  .timber-grid,
+  .workflow-list { grid-template-columns: 1fr; }
+  .timber-card { padding: 1.25rem; }
+  .truss-figure { padding: .6rem; }
+  .truss-label { font-size: 17px; }
+}
