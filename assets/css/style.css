@@ -1067,3 +1067,18 @@ h1 {
 @media (max-width: 700px) {
   .contact-layout { grid-template-columns: 1fr; gap: 1.5rem; }
 }
+
+
+/* Clarifications on BTC terminology and regional context table */
+.btc-checklist {
+  margin: .6rem 0 1.1rem;
+  padding-left: 1.25rem;
+  color: var(--ink-soft);
+  font-size: .92rem;
+}
+.btc-checklist li { margin: .45rem 0; }
+.regional-table-wrap { margin: 1.5rem 0 2rem; }
+.regional-table { min-width: 760px; }
+.regional-table th,
+.regional-table td { line-height: 1.55; }
+.regional-table tbody th { min-width: 155px; }
