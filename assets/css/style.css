@@ -1082,3 +1082,42 @@ h1 {
 .regional-table th,
 .regional-table td { line-height: 1.55; }
 .regional-table tbody th { min-width: 155px; }
+
+/* BTC comparison figures and compact mobile reading */
+.burundi-card h4 {
+  margin: 1.35rem 0 .45rem;
+  color: var(--forest);
+  font-size: 1rem;
+}
+.btc-table-wrap {
+  margin: 1rem 0 .65rem;
+}
+.btc-table {
+  min-width: 560px;
+  font-size: .88rem;
+}
+.btc-table caption {
+  padding: .85rem 1rem;
+  color: var(--ink-soft);
+  text-align: left;
+  font-weight: 600;
+}
+.btc-table th,
+.btc-table td {
+  padding: .8rem .9rem;
+}
+.btc-table-note {
+  margin: .5rem 0 1rem !important;
+  font-size: .82rem !important;
+}
+.btc-contact-cta {
+  margin: 1.1rem 0 !important;
+  padding: 1rem;
+  border-left: 3px solid var(--clay);
+  background: var(--cream);
+  color: var(--ink) !important;
+}
+.btc-contact-cta a {
+  font-weight: 700;
+  white-space: nowrap;
+}
