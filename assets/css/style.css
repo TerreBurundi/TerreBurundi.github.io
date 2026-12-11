@@ -1025,6 +1025,13 @@ h1 {
   font-size: clamp(1.9rem, 3.6vw, 2.8rem);
 }
 
+.contact-callout {
+  margin: 0 0 .8rem;
+  color: var(--forest);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
 .contact-heading p:last-child {
   max-width: 620px;
   margin: 0;
